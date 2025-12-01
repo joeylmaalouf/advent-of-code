@@ -9,3 +9,4 @@ https://adventofcode.com
 * 2022: Python 3
 * 2023: Perl 6
 * 2024: Perl 6
+* 2025: Perl 6
